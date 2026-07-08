@@ -1369,9 +1369,7 @@ function NeverZen.new(config)
 	ProfileIcon.BorderSizePixel = 0
 	ProfileIcon.Position = UDim2.new(0, 5, 1.3, 0)
 	ProfileIcon.Size = UDim2.new(0, 35, 0, 35)
-	pcall(function()
-		ProfileIcon.Image = Services.Players:GetUserThumbnailAsync(LocalPlayer.UserId,Enum.ThumbnailType.HeadShot,Enum.ThumbnailSize.Size150x150)
-	end)
+	ProfileIcon.Image = "rbxassetid://130969497250062"
 	task.delay(0.45,function()
 		TweenService:Create(ProfileIcon,TweenInfo.new(1,Enum.EasingStyle.Quint,Enum.EasingDirection.InOut),{
 			Position = UDim2.new(0, 5, 0.5, 0)
@@ -1396,7 +1394,7 @@ function NeverZen.new(config)
 	UsernameText.Position = UDim2.new(0, 47, 1.4, 0)
 	UsernameText.Size = UDim2.new(1, -35, 0, -25)
 	UsernameText.Font = Enum.Font.GothamBold
-	UsernameText.Text = string.sub(LocalPlayer.DisplayName , 0, math.round(#LocalPlayer.DisplayName / 2))..string.rep("*",math.round(#LocalPlayer.DisplayName / 2));
+	UsernameText.Text = "messiah"
 	UsernameText.TextColor3 = Color3.fromRGB(206, 206, 206)
 	UsernameText.TextSize = 14.000
 	UsernameText.TextXAlignment = Enum.TextXAlignment.Left
