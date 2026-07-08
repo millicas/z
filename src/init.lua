@@ -1369,7 +1369,7 @@ function NeverZen.new(config)
 	ProfileIcon.BorderSizePixel = 0
 	ProfileIcon.Position = UDim2.new(0, 5, 1.3, 0)
 	ProfileIcon.Size = UDim2.new(0, 35, 0, 35)
-	ProfileIcon.Image = "rbxassetid://130969497250062"
+	ProfileIcon.Image = "rbxassetid://95790540091588"
 	task.delay(0.45,function()
 		TweenService:Create(ProfileIcon,TweenInfo.new(1,Enum.EasingStyle.Quint,Enum.EasingDirection.InOut),{
 			Position = UDim2.new(0, 5, 0.5, 0)
